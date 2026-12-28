@@ -164,6 +164,6 @@ See `NOTICE.txt` for third-party model and software notices.
 
 ---
 
-**Developed by [Srivachan](https://github.com/srivachan-2)**
+**Developed by [ArepalliSupritha](https://github.com/ArepalliSupritha)**
 
 *From a college machine learning project to a publicly deployed browser-based AI application.*
